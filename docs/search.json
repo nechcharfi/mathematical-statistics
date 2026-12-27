@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mathematical Statistics",
+    "section": "",
+    "text": "Preface\nWelcome to Mathematical Statistics.\nThis textbook develops the foundations of mathematical statistics through intuition, mathematical reasoning, and interactive simulations.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "probability.html",
+    "href": "probability.html",
+    "title": "1  Probability Theory",
+    "section": "",
+    "text": "1.1 Introduction\nProbability theory provides the mathematical foundation for statistical inference.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Probability Theory</span>"
+    ]
+  },
+  {
+    "objectID": "probability.html#the-probability-of-an-event",
+    "href": "probability.html#the-probability-of-an-event",
+    "title": "1  Probability Theory",
+    "section": "1.2 The probability of an event",
+    "text": "1.2 The probability of an event\nFor any event \\(A\\), its probability satisfies:\n\\[\n0 \\leq P(A) \\leq 1\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Probability Theory</span>"
+    ]
+  }
+]

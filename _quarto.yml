@@ -1,0 +1,15 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Mathematical Statistics"
+  author: "Nour-Eddine Ech-Charfi"
+  chapters:
+    - index.qmd
+    - probability.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true

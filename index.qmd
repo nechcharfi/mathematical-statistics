@@ -1,0 +1,7 @@
+# Preface {.unnumbered}
+
+Welcome to Mathematical Statistics.
+
+This textbook develops the foundations of mathematical
+statistics through intuition, mathematical reasoning,
+and interactive simulations.

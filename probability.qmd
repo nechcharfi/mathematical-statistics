@@ -1,0 +1,14 @@
+# Probability Theory
+
+## Introduction
+
+Probability theory provides the mathematical foundation
+for statistical inference.
+
+## The probability of an event
+
+For any event $A$, its probability satisfies:
+
+$$
+0 \leq P(A) \leq 1
+$$
