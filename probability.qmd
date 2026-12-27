@@ -12,3 +12,53 @@ For any event $A$, its probability satisfies:
 $$
 0 \leq P(A) \leq 1
 $$
+
+## Exploring the normal distribution
+
+The normal distribution is characterized by its mean
+$\mu$ and standard deviation $\sigma$.
+
+$$
+f(x)=\frac{1}{\sigma\sqrt{2\pi}}
+\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
+$$
+
+Move the sliders to explore how these parameters
+affect the probability density.
+
+```{ojs}
+//| echo: false
+
+viewof mu = Inputs.range([-3, 3], {
+  value: 0,
+  step: 0.1,
+  label: "Mean"
+})
+
+viewof sigma = Inputs.range([0.5, 2.5], {
+  value: 1,
+  step: 0.1,
+  label: "Standard deviation"
+})
+
+Plot.plot({
+  height: 350,
+  x: {domain: [-8, 8], label: "x"},
+  y: {domain: [0, 0.85], label: "Probability density", grid: true},
+  marks: [
+    Plot.ruleY([0]),
+    Plot.ruleX([mu], {strokeDasharray: "4,4"}),
+    Plot.lineY(
+      Array.from({length: 401}, (_, i) => {
+        const x = -8 + i * 16 / 400;
+        return {
+          x: x,
+          density: Math.exp(-Math.pow((x-mu)/sigma, 2)/2)
+                   / (sigma * Math.sqrt(2*Math.PI))
+        };
+      }),
+      {x: "x", y: "density", stroke: "#2166ac", strokeWidth: 3}
+    )
+  ]
+})
+```
